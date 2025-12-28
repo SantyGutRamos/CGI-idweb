@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Búsqueda Avanzada</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="menu">
+        <a href="buscasimple.html">Búsqueda Simple</a>
+        <a href="buscaimagen.html">Búsqueda de Imágenes</a>
+        <a href="buscaavanzada.html">Búsqueda Avanzada</a>
+    </nav>
+    <div class="advanced-container">
+        <form action="https://www.google.com/search" method="GET" class="advanced-form">
+            <label for="as_q">Todas estas palabras:</label>
+            <input type="text" id="as_q" name="as_q" class="advanced-input">
+            
+            <label for="as_epq">Esta palabra o frase exacta:</label>
+            <input type="text" id="as_epq" name="as_epq" class="advanced-input">
+            
+            <label for="as_eq">Ninguna de estas palabras:</label>
+            <input type="text" id="as_eq" name="as_eq" class="advanced-input">
+            
+            <button type="submit" class="advanced-button">Búsqueda avanzada</button>
+        </form>
+    </div>
+</body>
+</html>
